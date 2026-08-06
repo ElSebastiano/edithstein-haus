@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edithstein-haus.aurora-innovations.de/sitemap.xml
